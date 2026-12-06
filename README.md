@@ -55,7 +55,7 @@ I felt that through using an article that discussed the intersectionality of AI 
 
 
 # Artefact 4: Workshop Personal Reflection
-![Artefact 4](4.jpg)
+![Artefact 4]
 Previously I believed making an ethical choice meant looking at which option gave the best results but once I studied Kant’s ideas, this has completely shifted the way I now think about ethics.  In particular, I found the concept of duty, honesty and respecting others very relevant to considering my potential future career within the ICT industry.
 For example, suppose I develop a system that collects user’s personal information – I can’t just focus on whether or not the system works perfectly because this fails to address questions such as: have we been respectful when dealing with users’ information? Are their rights protected?
 A lot of what makes this topic interesting and meaningful to me is reflecting upon how dependent we all are on various technologies to get through each day and often times, don't know what happens to our personal information or even understand the processes behind some of these decisions. Given that, the prospect of having an opportunity to create technologies that impact people’s lives directly makes me reflect further on the importance of becoming a great ICT professional not just for myself but also in terms of ensuring those who benefit from the technologies created by me, are treated respectfully and appropriately.
