@@ -73,4 +73,3 @@ Helpful Professor Explains! (2025) ‘What is Kantian Ethics? (Easy Explanation)
 
 Niccum, J. (2025) ‘AI can imitate morality without actually possessing it, new philosophy study finds’, *KU News*, 22 August. Available at: https://news.ku.edu/news/article/ai-can-imitate-morality-without-actually-possessing-it-new-philosophy-study-finds (Accessed: 12 August 2026).
 
-Reference 4
